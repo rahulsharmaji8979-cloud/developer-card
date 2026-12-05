@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rahul | Aspiring Full Stack Developer</title>
+
+  <style>
+    /* sab cheez ka default margin hata diya */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background: #bfe3ff;
+      color: #111;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 28px 16px;
+    }
+
+    /* main card */
+    .card {
+      background: #fff;
+      width: 100%;
+      max-width: 440px;
+      border: 3px solid #111;
+      border-radius: 14px;
+      box-shadow: 8px 8px 0 #111;
+      overflow: hidden;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+
+    .card:hover {
+      transform: translate(-3px, -3px);
+      box-shadow: 11px 11px 0 #111;
+    }
+
+    /* upar ka yellow part */
+    .top {
+      background: #ffd23f;
+      padding: 28px 20px 24px;
+      text-align: center;
+      border-bottom: 3px solid #111;
+    }
+
+    .avatar {
+      width: 92px;
+      height: 92px;
+      margin: 0 auto 14px;
+      border: 3px solid #111;
+      border-radius: 50%;
+      background: #fff;
+      font-size: 42px;
+      font-weight: bold;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    h1 {
+      font-size: 29px;
+    }
+
+    .role {
+      margin-top: 5px;
+      font-size: 16px;
+      font-weight: bold;
+    }
+
+    /* green dot wala status */
+    .status {
+      display: inline-block;
+      margin-top: 14px;
+      padding: 5px 14px;
+      background: #fff;
+      border: 2px solid #111;
+      border-radius: 20px;
+      font-size: 13px;
+    }
+
+    .status::before {
+      content: "";
+      display: inline-block;
+      width: 9px;
+      height: 9px;
+      margin-right: 7px;
+      background: #2ecc71;
+      border: 1.5px solid #111;
+      border-radius: 50%;
+    }
+
+    .content {
+      padding: 4px 22px 24px;
+    }
+
+    h2 {
+      font-size: 18px;
+      margin: 22px 0 8px;
+    }
+
+    p {
+      font-size: 15px;
+      line-height: 1.6;
+    }
+
+    .group {
+      font-size: 13px;
+      font-weight: bold;
+      color: #444;
+      margin: 12px 0 6px;
+    }
+
+    /* skills ke chhote boxes */
+    .skills {
+      list-style: none;
+    }
+
+    .skills li {
+      display: inline-block;
+      border: 2px solid #111;
+      border-radius: 20px;
+      padding: 5px 13px;
+      margin: 0 6px 8px 0;
+      font-size: 14px;
+      background: #fff6c9;
+      transition: background 0.2s;
+    }
+
+    .skills li:hover {
+      background: #ffd23f;
+    }
+
+    /* jo abhi seekh raha hu uske liye dashed border */
+    .skills.learning li {
+      border-style: dashed;
+      background: #fff;
+    }
+
+    /* project ka box */
+    .project {
+      border: 2px solid #111;
+      border-radius: 10px;
+      padding: 12px 14px;
+      background: #e6f3ff;
+    }
+
+    .project h3 {
+      font-size: 15px;
+      margin-bottom: 4px;
+    }
+
+    .project p {
+      font-size: 14px;
+    }
+
+    .interests {
+      padding-left: 20px;
+      font-size: 15px;
+      line-height: 1.8;
+    }
+
+    .goal {
+      margin-top: 22px;
+      padding: 12px 14px;
+      background: #e6f3ff;
+      border-left: 5px solid #111;
+      font-size: 14px;
+      line-height: 1.5;
+    }
+
+    /* neeche ke buttons */
+    .links {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-top: 22px;
+    }
+
+    .links a {
+      flex: 1;
+      min-width: 100px;
+      text-align: center;
+      text-decoration: none;
+      color: #111;
+      font-size: 14px;
+      font-weight: bold;
+      padding: 10px;
+      background: #ffd23f;
+      border: 2px solid #111;
+      border-radius: 8px;
+      box-shadow: 3px 3px 0 #111;
+      transition: transform 0.15s, box-shadow 0.15s;
+    }
+
+    .links a:hover {
+      transform: translate(2px, 2px);
+      box-shadow: 1px 1px 0 #111;
+    }
+
+    /* chhote phone ke liye */
+    @media (max-width: 380px) {
+      h1 {
+        font-size: 25px;
+      }
+      .content {
+        padding: 2px 16px 22px;
+      }
+      .card {
+        box-shadow: 5px 5px 0 #111;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="card">
+
+    <div class="top">
+      <!-- yaha apna pehla letter likho -->
+      <div class="avatar">R</div>
+      <!-- yaha apna naam likho -->
+      <h1>Rahul</h1>
+      <p class="role">Aspiring Full Stack Developer</p>
+      <span class="status">Open to internships</span>
+    </div>
+
+    <div class="content">
+
+      <h2>About me</h2>
+      <p>
+        I like building websites from start to finish, from the design on
+        the screen to the logic behind it. I care about clean code, simple
+        layouts and pages that work well on every screen size.
+      </p>
+
+      <h2>Skills</h2>
+
+      <p class="group">Front end</p>
+      <ul class="skills">
+        <li>HTML5</li>
+        <li>CSS3</li>
+        <li>JavaScript</li>
+        <li>Responsive design</li>
+      </ul>
+
+      <p class="group">Tools</p>
+      <ul class="skills">
+        <li>Git</li>
+        <li>GitHub</li>
+      </ul>
+
+      <!-- jo tumhe nahi aata wo yaha se hata do -->
+      <p class="group">Currently learning</p>
+      <ul class="skills learning">
+        <li>React</li>
+        <li>Node.js</li>
+        <li>MongoDB</li>
+      </ul>
+
+      <h2>Project</h2>
+      <!-- sirf wahi project rakho jo tumne banaya hai -->
+      <div class="project">
+        <h3>Personal Developer Card</h3>
+        <p>
+          This page. A responsive card built with HTML and CSS to
+          introduce myself, my skills and my interests.
+        </p>
+      </div>
+
+      <h2>Interests</h2>
+      <!-- apne hobbies yaha change kar lo -->
+      <ul class="interests">
+        <li>Making small websites</li>
+        <li>Listening to music</li>
+        <li>Playing cricket</li>
+        <li>Learning new things</li>
+      </ul>
+
+      <p class="goal">
+        <strong>My goal:</strong> to join a web development team as an
+        intern, learn from real projects and grow into a full stack
+        developer.
+      </p>
+
+      <!-- yaha apne asli links daalo -->
+      <div class="links">
+        <a href="https://github.com/your-username">GitHub</a>
+        <a href="https://linkedin.com/in/your-username">LinkedIn</a>
+        <a href="mailto:your-email@gmail.com">Email</a>
+      </div>
+
+    </div>
+  </div>
+</body>
+</html>
